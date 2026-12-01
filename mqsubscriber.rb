@@ -1,28 +1,28 @@
 class Mqsubscriber < Formula
   desc 'A subscriber for Sakura SimpleMQ and RabbitMQ.'
-  version '0.7.7'
+  version '0.8.0'
   homepage 'https://github.com/fujiwara/mqsubscriber'
   license 'MIT'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.7.7/mqsubscriber_v0.7.7_darwin_arm64.tar.gz'
-      sha256 '9b6c1a7364f8777b977b0aa7ee4fa3abc7c1f44e66899f55c607e9eb29ef1fdc'
+      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.8.0/mqsubscriber_v0.8.0_darwin_arm64.tar.gz'
+      sha256 '2b0de6fada079924d42a5c7b5df76c9f73e596eb927bc09ac8995728d4aacc76'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.7.7/mqsubscriber_v0.7.7_darwin_amd64.tar.gz'
-      sha256 'e058ffc37704cca28f6e57530ccad0f7daaa2ebf327f73f9c7a4ee287d33d6de'
+      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.8.0/mqsubscriber_v0.8.0_darwin_amd64.tar.gz'
+      sha256 '76689cd454666797815d98674dabaefafcde51551fcbc66290f36a8da690adf9'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.7.7/mqsubscriber_v0.7.7_linux_arm64.tar.gz'
-      sha256 '5b62563c09b02a7c9b0f2331e58a4ef0684d43dad9c37754929f164c3706b0bd'
+      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.8.0/mqsubscriber_v0.8.0_linux_arm64.tar.gz'
+      sha256 '9de6fd880d93ce9c155d7ce590be8fa3b291282cfd83d214c221bcd1362b9532'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.7.7/mqsubscriber_v0.7.7_linux_amd64.tar.gz'
-      sha256 '8384f39595053b211dd435e1bdafa55f13661bc290bccd5772f0b1c5d47cd643'
+      url 'https://github.com/fujiwara/mqsubscriber/releases/download/v0.8.0/mqsubscriber_v0.8.0_linux_amd64.tar.gz'
+      sha256 '4abccead203618cf15c22720c37a1ba985342e3adfb556cc5aa2609eb16ba72a'
     end
   end
 

@@ -1,26 +1,26 @@
 class SakuraSecretsCli < Formula
-  version '0.3.4'
+  version '0.4.0'
   homepage 'https://github.com/fujiwara/sakura-secrets-cli'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.3.4/sakura-secrets-cli_v0.3.4_darwin_arm64.tar.gz'
-      sha256 '33a414e6a512c53b4fb39723ce6cb3ca915c2279317c7b9714a316d3c4f1a1a1'
+      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.4.0/sakura-secrets-cli_v0.4.0_darwin_arm64.tar.gz'
+      sha256 '8e6aa0ea64675ed212028d793a7191f73cad76c276e34bfa2a8075dd7cbfe3c3'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.3.4/sakura-secrets-cli_v0.3.4_darwin_amd64.tar.gz'
-      sha256 'a3c6eb8f16f92cc40567fc6f2039fc31d393717cec59ff6dc83999d47b2524a8'
+      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.4.0/sakura-secrets-cli_v0.4.0_darwin_amd64.tar.gz'
+      sha256 'a893f741ca072b5032fd15bd6e1956aa9903763f5549e12c6e82a5a3f45be2dd'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.3.4/sakura-secrets-cli_v0.3.4_linux_arm64.tar.gz'
-      sha256 '3258194f5944545339385c155b59d8a1196c7a47d391ac64ce43e592fceb5f4f'
+      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.4.0/sakura-secrets-cli_v0.4.0_linux_arm64.tar.gz'
+      sha256 '72d6ab8363083704e7fa1a0d9dc2c94eb499efbabc85073111d0441e8a335908'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.3.4/sakura-secrets-cli_v0.3.4_linux_amd64.tar.gz'
-      sha256 '4fabafe5e97ae21f38c096fe805207bf65e6cba36f3943331881e2d25353d154'
+      url 'https://github.com/fujiwara/sakura-secrets-cli/releases/download/v0.4.0/sakura-secrets-cli_v0.4.0_linux_amd64.tar.gz'
+      sha256 'cb0f31ad929875bed7d823926695fffaa02041b4e3ca64e9f145ec1ed5ad5ef7'
     end
   end
 
