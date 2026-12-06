@@ -28,7 +28,9 @@ make create/<tool-name>
 
 # Test a formula locally (requires Homebrew installed)
 make test/<tool-name>.rb
-# Equivalent to: HOMEBREW_DEVELOPER=true brew install --build-from-source <tool-name>.rb
+# Copies the formula into a temporary local tap (fujiwara/tap-test) and runs
+# `brew install --build-from-source fujiwara/tap-test/<tool-name>`, because
+# Homebrew no longer installs formulae from file paths.
 ```
 
 ## Formula Patterns

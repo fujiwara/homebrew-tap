@@ -47,7 +47,7 @@ jobs:
           build_failures=""
           for file in $(git diff --name-only -- '*.rb'); do
             echo "Building $file"
-            if ! brew install --formula --build-from-source "$file"; then
+            if ! make "test/$file"; then
               echo "::warning::Failed to build $file"
               build_failures="$build_failures $file"
             fi

@@ -32,7 +32,7 @@ jobs:
           failed=""
           for file in $differs; do
             echo "Building $file"
-            if ! brew install --formula --build-from-source "$file"; then
+            if ! make "test/$file"; then
               echo "::error::Failed to build $file"
               failed="$failed $file"
             fi
