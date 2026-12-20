@@ -1,27 +1,27 @@
 class TfstateLookup < Formula
   desc 'Lookup resource attributes in tfstate.'
-  version '1.12.3'
+  version '1.13.0'
   homepage 'https://github.com/fujiwara/tfstate-lookup'
 
   on_macos do
     if Hardware::CPU.arm?
-      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.12.3/tfstate-lookup_1.12.3_darwin_arm64.tar.gz'
-      sha256 '36cf67dddf688559c0deb67b4a34b21b7959763fa84a8f1de4c990e96d3553ea'
+      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.13.0/tfstate-lookup_1.13.0_darwin_arm64.tar.gz'
+      sha256 'dacbc6543bed0e1ef047b19f5889feae449792258fdf4eabc48516c60e08eb5e'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.12.3/tfstate-lookup_1.12.3_darwin_amd64.tar.gz'
-      sha256 'afbd58d9a7d49fe2a8a53a5413f4827988a89831ce4b4370228d1a679dd0818f'
+      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.13.0/tfstate-lookup_1.13.0_darwin_amd64.tar.gz'
+      sha256 'd9ce44bcc762a90ea79c9a395fdb5f9acf24a8e4491ab0b7c27b9e39ca8f5206'
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.12.3/tfstate-lookup_1.12.3_linux_arm64.tar.gz'
-      sha256 '3eb5074918c4a6d6701be3e74af9d2a93d763bde6cbef7f2f6fa7fd655986efd'
+      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.13.0/tfstate-lookup_1.13.0_linux_arm64.tar.gz'
+      sha256 '242ef61519e3ddea3e718ad5381c05af5c58567cf1a0e8c773ba5022d72593a0'
     end
     if Hardware::CPU.intel?
-      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.12.3/tfstate-lookup_1.12.3_linux_amd64.tar.gz'
-      sha256 '9c0098ad109f2b65ad96fdc2f5483aa589cf6cfe6c070d7c212209f2389fbe25'
+      url 'https://github.com/fujiwara/tfstate-lookup/releases/download/v1.13.0/tfstate-lookup_1.13.0_linux_amd64.tar.gz'
+      sha256 'ee71ee627e75a7d66a43d01c5fbaf0cbc3831f74dca284bcd0a2aef530fcfa42'
     end
   end
 
